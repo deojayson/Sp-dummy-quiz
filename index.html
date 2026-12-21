@@ -175,7 +175,7 @@
   <header class="hero">
     <span class="tag">Society Protocol for Dummies</span>
     <h1>No longer<br/>an <span class="hl">SP dummy</span><span class="vio">.</span></h1>
-    <p class="lede">You've probably been seeing <b>Society Protocol</b> and <b>"synchronized state"</b> all over, and you're finding it difficult to grasp what it's about. <b>I've got you covered.</b> Concepts first, one ordinary day, then a 10 question quiz. Share your score card on X so people know you're no longer an SP dummy. 🤣</p>
+    <p class="lede">You've probably been seeing <b>Society Protocol</b> and <b>"synchronized state"</b> all over, and you're finding it difficult to grasp what it's about. <b>I've got you covered.</b> Concepts first, one ordinary day, then a rotating 10 question quiz drawn from a pool of 36. Share your score card on X so people know you're no longer an SP dummy. 🤣</p>
     <div class="hero-cta">
       <a class="btn" href="#start">Start from the top ↓</a>
       <a class="btn ghost" href="#quiz">Skip to the quiz →</a>
@@ -297,7 +297,7 @@
         <p>Fees rise, rules change, accounts get banned by mistake. Portal is the exit that makes every other promise honest: Maya leaves <b>with her identity, history and property intact</b>, and arrives elsewhere as herself. Exit is real. It is not free, not instant, but it exists.</p></div>
       </div>
     </div>
-    <p class="honest"><b>Honest note:</b> today, the Web3 Outpost and SPEC exist. The rest is roadmap, being built in the open. Maya's day is where it's going. Nine problems, nine jobs, and none of them new. Every town, market and family already does them by hand, with notebooks, elders and memory. Society Protocol writes them into one shared system, so they still work for ten thousand people who have never met, without one company holding the notebook.</p>
+    <p class="honest"><b>Honest note:</b> today, the <b>Web3 Outpost</b> is live at app.societyprotocol.io. You create an account and earn badges for contribution, and those badges help decide who gets invited in as a founding Actor. <b>SPEC</b> stores measurable contribution, and holdings help decide starting Energy when new societies launch. SPEC is deliberately not used for direct voting, so money cannot buy governance. The rest is roadmap, being built in the open. Maya's day is where it's going. Nine problems, nine jobs, and none of them new. Every town, market and family already does them by hand, with notebooks, elders and memory. Society Protocol writes them into one shared system, so they still work for ten thousand people who have never met, without one company holding the notebook.</p>
   </section>
 
   <!-- QUIZ -->
@@ -305,7 +305,7 @@
     <div class="sec-head">
       <span class="tag">Prove it</span>
       <h2>Are you still an SP dummy?</h2>
-      <p>Ten questions. No login, no wahala. Get your score card at the end and post it on X.</p>
+      <p>Ten questions drawn from a rotating pool of 36, with the answers shuffled every time. No login, no wahala. Retake it and you get a fresh set, so memorizing letters will not save you. Get your score card at the end and post it on X.</p>
     </div>
 
     <div class="quiz-shell" id="quizShell">
@@ -353,7 +353,7 @@
 <script>
 (function(){
   "use strict";
-  var QUESTIONS = [
+  var POOL = [
     {
       topic: "Synchronized state",
       text: "Everyone keeps saying \"synchronized state.\" What does it actually mean?",
@@ -364,50 +364,134 @@
         "Your phone and laptop showing the same notifications"
       ],
       answer: 1,
-      why: "That's the whole trick: one shared record, updated together, so strangers can coordinate without trusting one middleman's notebook."
+      why: "That is the whole trick. One shared record, updated together, so strangers can coordinate without trusting one middleman and their notebook."
+    },
+    {
+      topic: "Synchronized state",
+      text: "Why does a shared record matter when strangers need to work together?",
+      options: [
+        "It lets them coordinate without trusting one middleman to keep the only copy of the truth",
+        "It means nobody ever disagrees about anything again",
+        "It gives one company a better view of every user",
+        "It removes the need for identity completely"
+      ],
+      answer: 0,
+      why: "Strangers do not need to trust each other first. They can check the same shared record and coordinate from there."
+    },
+    {
+      topic: "Synchronized state",
+      text: "What problem is Society Protocol really trying to solve?",
+      options: [
+        "Making one more social app with a nicer feed",
+        "Selling a faster coin to traders",
+        "Moving the nine jobs every society needs out of one company notebook and into one shared system nobody owns",
+        "Replacing every government on earth by next year"
+      ],
+      answer: 2,
+      why: "The nine jobs already exist in every society. Society Protocol moves them into one shared system that no single company controls."
     },
     {
       topic: "Actor",
       text: "In Society Protocol, what is an \"actor\"?",
       options: [
-        "Someone who performs in the protocol's marketing videos",
+        "Someone who performs in the protocol marketing videos",
         "A wallet address with the most tokens in it",
-        "A person, group or even an AI with an identity and history that follows them, instead of a fresh account on every app",
-        "A moderator appointed by the platform"
+        "A moderator appointed by the platform",
+        "A person, group or even an AI with an identity and history that follows them, instead of a fresh account on every app"
+      ],
+      answer: 3,
+      why: "You are an actor. Your identity and history travel with you, with no starting from zero on every new app."
+    },
+    {
+      topic: "Actor",
+      text: "Maya joins a new community. What travels with her as an actor?",
+      options: [
+        "Only a username, and only if nobody else took it",
+        "Her identity and her history, so she does not start again from zero",
+        "Nothing, because every app must own its own copy of her",
+        "Her password from the last platform she used"
+      ],
+      answer: 1,
+      why: "An actor carries identity and history from place to place. A new community does not mean a brand new person."
+    },
+    {
+      topic: "Actor",
+      text: "Which of these can be an actor?",
+      options: [
+        "Only a human with a verified phone number",
+        "Only a company with a legal department",
+        "A person, a group, or even an AI",
+        "Only whoever founded the platform"
       ],
       answer: 2,
-      why: "You are an actor. Your identity and history travel with you, with no starting from zero on every new app."
+      why: "Actors are wider than user accounts. A person, a group, or even an AI can hold an identity and a history."
     },
     {
       topic: "Energy",
       text: "What is Energy in Society Protocol?",
       options: [
         "A coin you buy once and hold forever",
-        "Your standing, which grows when you contribute and decays when you go inactive or misbehave",
         "A battery that powers the network servers",
+        "Your standing, which grows when you contribute and decays when you go inactive or misbehave",
         "A score only the platform team can see"
       ],
-      answer: 1,
+      answer: 2,
       why: "Energy is reputation you maintain. Contribute and it grows. Go inactive or misbehave and it decays."
+    },
+    {
+      topic: "Energy",
+      text: "Maya contributes to her community every week for a year. What should happen to her Energy?",
+      options: [
+        "It grows, because contribution builds standing",
+        "It stays frozen at whatever she started with",
+        "It resets to zero every month",
+        "It transfers to the platform founder"
+      ],
+      answer: 0,
+      why: "Energy rewards contribution over time. Showing up and adding value is exactly how standing grows."
+    },
+    {
+      topic: "Energy",
+      text: "What happens to Energy when someone goes inactive or misbehaves?",
+      options: [
+        "It grows faster, as a reward for resting",
+        "It decays",
+        "It gets locked away where nobody can ever check it",
+        "It turns into a permanent badge that never changes"
+      ],
+      answer: 1,
+      why: "Standing is maintained, not owned forever. Inactivity and misbehaviour make Energy decay."
     },
     {
       topic: "Communication",
       text: "Maya wakes up to 41 strangers pitching her. How does Communication fix that?",
       options: [
-        "Strangers pay to knock. Messaging someone who hasn't accepted you costs the sender, so spam stops being free",
+        "Strangers pay to knock. Messaging someone who has not accepted you costs the sender, so spam stops being free",
         "An AI reads all her messages and deletes the boring ones",
         "Strangers are banned from the network completely",
         "She has to change her username every week"
       ],
       answer: 0,
-      why: "Friends knock free. Strangers pay to knock. Nobody pays to shout at a stranger who won't answer, so the pitches never arrive."
+      why: "Friends knock free. Strangers pay to knock. Nobody pays to shout at a stranger who will not answer, so the pitches never arrive."
+    },
+    {
+      topic: "Communication",
+      text: "Under Communication, who knocks free and who pays?",
+      options: [
+        "Everyone pays the same, friends included",
+        "Friends knock free, and strangers pay to knock",
+        "Strangers knock free, and friends pay extra",
+        "Nobody can message anybody at all"
+      ],
+      answer: 1,
+      why: "Accepted people reach you freely. A stranger who has not been accepted pays for your attention, which makes spam expensive."
     },
     {
       topic: "Farming",
-      text: "Maya's client swears he paid. Her record says he didn't. What does Farming do here?",
+      text: "Maya's client swears he paid. Her record says he did not. What does Farming do here?",
       options: [
         "It grows crops to pay the disputed amount",
-        "It asks a platform admin to decide who's lying",
+        "It asks a platform admin to decide who is lying",
         "It deletes the record so nobody can argue about it",
         "Many keepers hold the shared record together, each checking the others, so no single keeper can quietly rewrite history"
       ],
@@ -415,16 +499,64 @@
       why: "Farming means the record has many keepers watching each other. Maya and her client check a record neither of them controls."
     },
     {
-      topic: "Parenting and Curation",
-      text: "Maya needs a designer by Friday, but every profile could be anybody. What do Parenting and Curation do here?",
+      topic: "Farming",
+      text: "Why have many keepers hold the shared record instead of one?",
       options: [
-        "They hide every profile until Maya pays",
-        "They let the designer delete every bad review",
-        "Someone vouched for the designer, so misbehaviour touches their name too, and praise or warnings carry a price so fake glowing reviews stop being cheap",
-        "They assign Maya a designer at random"
+        "So the record loads more slowly",
+        "So each keeper can check the others and no single keeper can quietly rewrite history",
+        "So one keeper can charge more rent",
+        "So users have more passwords to remember"
+      ],
+      answer: 1,
+      why: "Many keepers checking each other is what keeps the shared record honest without one trusted middleman."
+    },
+    {
+      topic: "Parenting",
+      text: "A designer Maya wants to hire just appeared from nowhere. What does Parenting say about that?",
+      options: [
+        "Nobody just appears. Someone vouches for you, and misbehaviour touches their name too",
+        "Newcomers should always be trusted instantly",
+        "Only the platform team may vouch for anyone",
+        "Vouching is banned because it slows growth"
+      ],
+      answer: 0,
+      why: "Parenting means somebody brought you in and put their name behind you. Your behaviour reflects on them too."
+    },
+    {
+      topic: "Parenting",
+      text: "Why does vouching work better than a blank new profile?",
+      options: [
+        "The voucher has nothing at stake, so it stays casual",
+        "It hides the newcomer from everyone",
+        "The voucher's name is on the line, so bringing in a bad actor costs the voucher too",
+        "It guarantees the newcomer will never misbehave"
       ],
       answer: 2,
-      why: "Parenting means nobody just appears. Curation means praise and warnings carry a price, so trust gets harder to fake."
+      why: "A vouch means something because the voucher shares the consequences. That is what makes the signal worth reading."
+    },
+    {
+      topic: "Curation",
+      text: "Glowing reviews for the designer are everywhere. How does Curation make them believable?",
+      options: [
+        "Reviews are written only by the platform team",
+        "Praise and warnings carry a price, so fake glowing reviews stop being cheap",
+        "Negative reviews are deleted on sight",
+        "Every review must be five stars"
+      ],
+      answer: 1,
+      why: "When praise and warnings carry a price, faking them costs real money. Cheap fake trust stops working."
+    },
+    {
+      topic: "Curation",
+      text: "What is Curation really deciding?",
+      options: [
+        "Which colour the app logo should be",
+        "Who owns Maya's files",
+        "What is good, through praise and warnings that carry a price",
+        "When strangers may send messages"
+      ],
+      answer: 2,
+      why: "Every society decides what is good somehow. Curation makes that judgment carry a price so it is harder to fake."
     },
     {
       topic: "Property",
@@ -439,16 +571,64 @@
       why: "The rules are written into the thing itself, instead of sitting in a terms page she never read."
     },
     {
-      topic: "Organizations and Governance",
-      text: "Maya's group is arguing and one admin holds the password. What do Organizations and Governance do?",
+      topic: "Property",
+      text: "Maya hands her slot to someone else. Where do the rules for that handover live?",
+      options: [
+        "In a support ticket she hopes someone reads",
+        "Written into the thing itself, so they travel with it",
+        "In the memory of the group admin",
+        "Nowhere, handovers are pure vibes"
+      ],
+      answer: 1,
+      why: "Property writes ownership, use and handover rules into the thing itself. The rules move when the thing moves."
+    },
+    {
+      topic: "Organizations",
+      text: "Maya's group is arguing and one admin holds the password. What do Organizations change?",
       options: [
         "They give the admin even more power",
         "They shut the group down at the first argument",
-        "They let the loudest member win",
-        "The group stands on its own with members, rules and a treasury nobody can lock, and disputes get settled with the judgment and reasons recorded"
+        "The group stands on its own with members, rules and a treasury nobody can lock",
+        "They let the loudest member win"
       ],
-      answer: 3,
-      why: "No single admin owns the group. Governance settles the dispute in the open, and the decision binds."
+      answer: 2,
+      why: "The group is a thing in itself, not one admin account. Members, rules and treasury exist beyond any single password."
+    },
+    {
+      topic: "Organizations",
+      text: "What can a group hold under Organizations?",
+      options: [
+        "Members, rules and a treasury that nobody can lock",
+        "Only a group photo",
+        "One admin password and nothing else",
+        "A list of banned words"
+      ],
+      answer: 0,
+      why: "An organization carries its own members, rules and treasury. No single person can lock the whole group out."
+    },
+    {
+      topic: "Governance",
+      text: "The group dispute needs settling. What does Governance provide?",
+      options: [
+        "A coin flip nobody can question",
+        "Judgment recorded, reasons visible and the decision binding",
+        "A private decision by whoever shouts loudest",
+        "An automatic ban for everyone involved"
+      ],
+      answer: 1,
+      why: "Governance settles disputes in the open. The judgment and the reasons are recorded, and the decision binds."
+    },
+    {
+      topic: "Governance",
+      text: "Why record the reasons behind a governance decision?",
+      options: [
+        "So the decision can be checked instead of trusted blindly",
+        "To make the paperwork longer",
+        "Reasons are recorded only when the admin feels like it",
+        "So losers can be mocked in public"
+      ],
+      answer: 0,
+      why: "Visible reasons make power answerable. People can see why a decision was made, not just what it was."
     },
     {
       topic: "Hunting",
@@ -463,16 +643,148 @@
       why: "You can leave. You cannot take and vanish for free, because inactivity slowly shrinks your share."
     },
     {
+      topic: "Hunting",
+      text: "Under Hunting, what happens to the share of someone who stops showing up?",
+      options: [
+        "It grows while they sleep",
+        "It stays protected forever, no matter what",
+        "It slowly shrinks as Energy flows to active members",
+        "It transfers to the newest member automatically"
+      ],
+      answer: 2,
+      why: "Hunting keeps value flowing toward people who are present and contributing. Vanishing has a slow, steady cost."
+    },
+    {
       topic: "Portal",
       text: "The platform turns bad, with fees up, rules changed and bans flying. What does Portal give Maya?",
       options: [
         "A customer support ticket that gets answered faster",
-        "An exit where she leaves with her identity, history and property intact, and arrives elsewhere as herself",
         "A discount if she promises to stay",
-        "A fresh account with a new username and zero history"
+        "A fresh account with a new username and zero history",
+        "An exit where she leaves with her identity, history and property intact, and arrives elsewhere as herself"
+      ],
+      answer: 3,
+      why: "Portal is the exit that makes every other promise honest. The exit is real. It is not free, not instant, but it exists."
+    },
+    {
+      topic: "Portal",
+      text: "Which sentence about Portal is honest?",
+      options: [
+        "Exit is real, though it is not free and not instant",
+        "Exit is instant and costs nothing at all",
+        "Exit exists only for the platform team",
+        "Exit means abandoning your identity and property"
+      ],
+      answer: 0,
+      why: "Portal promises a real exit with identity, history and property intact. Honest version: real, but not free and not instant."
+    },
+    {
+      topic: "Web3 Outpost",
+      text: "What is the Web3 Outpost today?",
+      options: [
+        "A rumour with no live product behind it",
+        "The live app at app.societyprotocol.io, where you create an account and earn badges for contribution",
+        "A physical office you must visit in person",
+        "A private club for token whales only"
       ],
       answer: 1,
-      why: "Portal is the exit that makes every other promise honest. The exit is real. It is not free, not instant, but it exists."
+      why: "The Web3 Outpost is live today. Create an account, contribute, and earn badges for that contribution."
+    },
+    {
+      topic: "Web3 Outpost",
+      text: "What do badges in the Web3 Outpost help decide?",
+      options: [
+        "Who gets invited in as a founding Actor",
+        "Who wins a free phone every month",
+        "Which colour the logo turns",
+        "Nothing, badges are pure decoration"
+      ],
+      answer: 0,
+      why: "Badges record contribution in the Outpost, and they help decide who gets invited in as a founding Actor."
+    },
+    {
+      topic: "Web3 Outpost",
+      text: "Maya wants to start today instead of waiting for the full roadmap. Where does she go?",
+      options: [
+        "Nowhere, nothing exists yet",
+        "A random token sale page",
+        "The Web3 Outpost at app.societyprotocol.io",
+        "Her old platform support page"
+      ],
+      answer: 2,
+      why: "The Outpost is the live starting point today, while the rest of Maya's day is roadmap being built in the open."
+    },
+    {
+      topic: "SPEC",
+      text: "What does SPEC store?",
+      options: [
+        "Measurable contribution",
+        "Private messages between strangers",
+        "Platform advertising revenue",
+        "Passwords for every app"
+      ],
+      answer: 0,
+      why: "SPEC stores measurable contribution, so what you have actually done can be counted instead of guessed."
+    },
+    {
+      topic: "SPEC",
+      text: "How do SPEC holdings matter when a new society launches?",
+      options: [
+        "They decide the society name",
+        "They help decide starting Energy",
+        "They buy the founder a bigger office",
+        "They erase everyone history"
+      ],
+      answer: 1,
+      why: "Holdings help decide starting Energy when new societies launch, so past contribution counts at the start."
+    },
+    {
+      topic: "SPEC",
+      text: "What is SPEC deliberately not used for?",
+      options: [
+        "Storing measurable contribution",
+        "Helping decide starting Energy",
+        "Direct voting, so money cannot buy governance",
+        "Recording anything at all"
+      ],
+      answer: 2,
+      why: "SPEC is deliberately kept away from direct voting. Contribution counts, but money cannot simply buy governance."
+    },
+    {
+      topic: "Nine jobs",
+      text: "How many Value Functions, or jobs, does Society Protocol name?",
+      options: [
+        "Three",
+        "Five",
+        "Nine",
+        "Twenty one"
+      ],
+      answer: 2,
+      why: "Nine jobs: Parenting, Hunting, Property, Curation, Governance, Organizations, Communication, Farming and Portal."
+    },
+    {
+      topic: "Nine jobs",
+      text: "Today those nine jobs mostly live where?",
+      options: [
+        "Inside platform walls, in notebooks each company owns",
+        "In one shared system nobody owns",
+        "On paper in every town hall",
+        "Nowhere, societies run without them"
+      ],
+      answer: 0,
+      why: "Today platforms do the nine jobs inside their own walls. Your identity, history, audience and money live in their notebook."
+    },
+    {
+      topic: "Nine jobs",
+      text: "A ban, a rule change or a shutdown hits Maya's platform. What happens today, and what changes under Society Protocol?",
+      options: [
+        "Today she keeps everything, and under Society Protocol she loses it",
+        "Today she starts again from zero, while under Society Protocol her identity, history and property can move with her",
+        "Nothing changes in either world",
+        "Today the platform apologises and pays her rent"
+      ],
+      answer: 1,
+      why: "That is the heart of it. Today the notebook owns you. Under Society Protocol, you can leave and still arrive as yourself."
     }
   ];
 
@@ -484,6 +796,47 @@
   ];
 
   var idx = 0, score = 0, answered = false, results = [];
+  var QUESTIONS = [], deck = [], lastSet = [];
+
+  function shuffle(arr){
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--){
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  // Deal 10 from a shuffled deck so retakes get fresh questions.
+  // When the deck runs low, refill from the pool while excluding
+  // the set just played, so no question repeats back to back.
+  function drawSet(){
+    var picked = [];
+    while (picked.length < 10 && deck.length) picked.push(deck.pop());
+    if (picked.length < 10){
+      var blocked = {};
+      picked.forEach(function(q){ blocked[q.text] = true; });
+      lastSet.forEach(function(text){ blocked[text] = true; });
+      var refill = shuffle(POOL.filter(function(q){ return !blocked[q.text]; }));
+      while (picked.length < 10) picked.push(refill.pop());
+      deck = refill;
+    }
+    lastSet = picked.map(function(q){ return q.text; });
+    QUESTIONS = shuffle(picked).map(function(q){
+      var options = shuffle(q.options.map(function(text, i){
+        return { text: text, correct: i === q.answer };
+      }));
+      var answer = 0;
+      options.forEach(function(o, i){ if (o.correct) answer = i; });
+      return {
+        topic: q.topic,
+        text: q.text,
+        why: q.why,
+        options: options.map(function(o){ return o.text; }),
+        answer: answer
+      };
+    });
+  }
 
   var el = function(id){ return document.getElementById(id); };
   var qCount=el("qCount"), qFill=el("qFill"), qBar=el("qBar"), qScore=el("qScore"),
@@ -555,7 +908,7 @@
     var t = tierFor(score);
     return "I scored " + score + "/10 on the SP Dummy Quiz: \"" + t.title + "\" 🎓\n\n" +
       "Synchronized state, actors, strangers paying to knock. I finally get what @ProtocolSociety is building.\n\n" +
-      "Think you are no longer an SP dummy? Take the quiz by @deojayson20 and share your score card.\n\n" +
+      "Think you are no longer an SP dummy? Take the quiz by @deojayson20 and share your score card. Every retake deals a fresh set from a pool of 36.\n\n" +
       "Take the quiz: https://deojayson.github.io/Sp-dummy-quiz/";
   }
 
@@ -584,6 +937,7 @@
 
   el("retakeBtn").addEventListener("click", function(){
     idx = 0; score = 0; results = [];
+    drawSet();
     el("result").className = "";
     el("copyMsg").textContent = "";
     el("quizShell").style.display = "";
@@ -640,6 +994,8 @@
     el("copyMsg").textContent = "Score card downloaded ✓ Attach it to your X post.";
   });
 
+  deck = shuffle(POOL);
+  drawSet();
   render();
 })();
 </script>
